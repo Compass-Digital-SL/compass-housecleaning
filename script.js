@@ -531,7 +531,7 @@ if (motion) {
     .to('[data-hero-detail]', { opacity: 1, y: 0, scale: 1, duration: 1.1 }, 1.05)
     .fromTo('.hero__light', { opacity: 0, xPercent: 0 }, { opacity: 1, xPercent: 420, duration: 2.4, ease: 'power1.inOut' }, 1.2)
     .to('.hero__light', { opacity: 0, duration: .4 }, '>-0.4')
-    .add(() => gsap.set('[data-hero-arch]', { clearProps: 'clipPath' }));
+    .add(() => gsap.set('[data-hero-arch]', { clipPath: 'none' }));
 
   // gentle hero drift on scroll
   gsap.to('[data-hero-arch] img', { yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
