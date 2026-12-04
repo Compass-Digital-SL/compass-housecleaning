@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wrenfold Home Care · Come Home to a Fresh Start</title>
+  <meta name="description" content="Wrenfold Home Care is a fictional premium home-cleaning concept by Compass Digital: regular, deep, move-in and move-out cleaning with a simple booking request flow.">
+  <meta name="theme-color" content="#F7F5F0">
+  <link rel="canonical" href="https://compass-housecleaning.vercel.app/">
+  <meta property="og:title" content="Wrenfold Home Care · Come Home to a Fresh Start">
+  <meta property="og:description" content="Thoughtful home cleaning, handled with care. A fictional Compass Digital concept with a working booking-request flow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://compass-housecleaning.vercel.app/">
+  <meta property="og:image" content="https://compass-housecleaning.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A sunlit, freshly tidied living room with a cream sofa and tall windows">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..500&family=Onest:wght@300..600&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-1800.webp" imagesrcset="assets/img/hero-900.webp 900w, assets/img/hero-1800.webp 1800w, assets/img/hero-2400.webp 2400w" imagesizes="(min-width: 900px) 50vw, 100vw">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("js-motion");setTimeout(function(){if(!window.gsap)document.documentElement.classList.remove("js-motion")},3500)}</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Wrenfold Home Care (fictional concept)","url":"https://compass-housecleaning.vercel.app/","description":"An illustrative Compass Digital concept for a residential cleaning business. Not a real operating company."}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Wrenfold Home Care, back to top">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 36V18a12 12 0 0 1 24 0v18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 36h24" stroke="currentColor" stroke-width="1.6"/><path d="M14 36V22.5c3.6 0 6 1.4 6 4.6 0-3.2 2.4-4.6 6-4.6V36" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="20" cy="12.5" r="1.6" fill="currentColor"/></svg>
+        <span class="brand__word">Wrenfold<span class="brand__sub">Home Care</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#included">What’s Included</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--forest btn--sm nav__cta" href="#book" data-book-link>Book Your Cleaning</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="sr-only">Menu</span><span class="nav__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden data-menu>
+      <nav aria-label="Mobile">
+        <a href="#services">Services</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#included">What’s Included</a>
+        <a href="#how">How Booking Works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--forest" href="#book" data-book-link>Book Your Cleaning</a>
+      <p class="menu__note">An illustrative Compass Digital concept.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A · HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="label hero__label" data-hero-fade><span class="dot" aria-hidden="true"></span>Residential home cleaning</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span>Come Home to</span></span>
+          <span class="line"><span><em>a Fresh Start.</em></span></span>
+        </h1>
+        <p class="hero__lede" data-hero-fade>Thoughtful home cleaning, handled with care. Enjoy a beautifully refreshed space without giving up your time.</p>
+        <div class="hero__actions" data-hero-fade>
+          <a class="btn btn--forest" href="#book" data-book-link>Book Your Cleaning <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--line" href="#services">Explore Our Services</a>
+        </div>
+        <ul class="hero__tags" data-hero-fade aria-label="Services at a glance">
+          <li>Regular</li><li>Deep</li><li>Move-in &amp; out</li><li>Kitchen &amp; bath</li><li>Custom</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="arch hero__arch" data-hero-arch>
+          <img src="assets/img/hero-1800.webp" srcset="assets/img/hero-900.webp 900w, assets/img/hero-1800.webp 1800w, assets/img/hero-2400.webp 2400w" sizes="(min-width: 900px) 50vw, 100vw" width="1800" height="1200" alt="A sunlit living room with a cream sofa, soft cushions, a glass coffee table and tall bright windows" fetchpriority="high">
+          <span class="hero__light" aria-hidden="true"></span>
+        </figure>
+        <figure class="hero__detail" data-hero-detail>
+          <img src="assets/img/intro-towels-640.webp" srcset="assets/img/intro-towels-640.webp 640w, assets/img/intro-towels-1200.webp 1200w" sizes="200px" width="640" height="960" alt="Fresh white towels folded neatly over a towel rail" loading="eager">
+        </figure>
+        <p class="hero__caption" data-hero-fade>The art of a fresh home</p>
+      </div>
+    </section>
+
+    <!-- B · INTRO -->
+    <section class="intro" id="approach" aria-labelledby="intro-title">
+      <div class="intro__grid">
+        <div class="intro__copy">
+          <p class="label" data-reveal>01 · Our approach</p>
+          <h2 class="display" id="intro-title" data-reveal>A little more care.<br><em>A lot more comfort.</em></h2>
+          <div class="intro__cols">
+            <p data-reveal>A clean home isn’t only about surfaces. It’s the quiet moment you walk in, put your bag down and feel the room breathe again.</p>
+            <p data-reveal>We work room by room, at a calm, unhurried pace, paying attention to the places you use most and the way you like your home to feel. Your preferences shape the clean, not a fixed script.</p>
+          </div>
+          <a class="link-arrow" href="#difference" data-reveal>How we work <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="intro__large arch arch--soft" data-reveal-img>
+          <img src="assets/img/intro-kitchen-1200.webp" srcset="assets/img/intro-kitchen-640.webp 640w, assets/img/intro-kitchen-1200.webp 1200w" sizes="(min-width: 900px) 34vw, 86vw" width="1200" height="1800" alt="A long, light-filled kitchen with pale wood cabinetry and clear, uncluttered countertops" loading="lazy" data-parallax>
+        </figure>
+        <figure class="intro__small" data-reveal-img>
+          <img src="assets/img/svc-custom-640.webp" srcset="assets/img/svc-custom-640.webp 640w, assets/img/svc-custom-1200.webp 1200w" sizes="(min-width: 900px) 250px, 44vw" width="640" height="960" alt="A feather duster brushing lightly over a marble kitchen counter" loading="lazy">
+          <figcaption>Small details, noticed.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- C · SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <header class="section-head">
+        <p class="label" data-reveal>02 · Cleaning services</p>
+        <h2 class="display" id="services-title" data-reveal>Six ways to <em>refresh</em> your home.</h2>
+        <p class="section-head__aside" data-reveal>Choose a service to see what it’s for. Every option leads straight to a booking request with that service already selected.</p>
+      </header>
+
+      <div class="svc-list" data-svc-list>
+        <article class="svc is-active" data-svc="regular">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="true" aria-controls="svc-regular" id="svc-regular-btn">
+              <span class="svc__num">01</span><span class="svc__name">Regular Home Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-regular" role="region" aria-labelledby="svc-regular-btn">
+            <figure class="svc__img"><img src="assets/img/svc-regular-900.webp" srcset="assets/img/svc-regular-900.webp 900w, assets/img/svc-regular-1800.webp 1800w" sizes="(min-width: 900px) 44vw, 90vw" width="900" height="506" alt="A person mopping a bright, airy room with pale floors and white curtains" loading="lazy"></figure>
+            <p class="svc__desc">For maintaining a consistently clean and comfortable home, visit after visit, at a rhythm that suits you.</p>
+            <p class="svc__meta">Good for · weekly, fortnightly or monthly upkeep</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="regular">Book This Service <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="svc" data-svc="deep">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="false" aria-controls="svc-deep" id="svc-deep-btn">
+              <span class="svc__num">02</span><span class="svc__name">Deep Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-deep" role="region" aria-labelledby="svc-deep-btn">
+            <figure class="svc__img"><img src="assets/img/svc-deep-900.webp" srcset="assets/img/svc-deep-900.webp 900w, assets/img/svc-deep-1800.webp 1800w" sizes="(min-width: 900px) 44vw, 90vw" width="900" height="600" alt="A gloved hand vacuuming the cushion of a grey upholstered seat" loading="lazy"></figure>
+            <p class="svc__desc">A more detailed clean for spaces that need extra attention: a reset before a season, an event or a fresh routine.</p>
+            <p class="svc__meta">Good for · a first visit or a thorough refresh</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="deep">Book This Service <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="svc" data-svc="move-in">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="false" aria-controls="svc-movein" id="svc-movein-btn">
+              <span class="svc__num">03</span><span class="svc__name">Move-In Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-movein" role="region" aria-labelledby="svc-movein-btn">
+            <figure class="svc__img"><img src="assets/img/svc-movein-900.webp" srcset="assets/img/svc-movein-900.webp 900w, assets/img/svc-movein-1800.webp 1800w" sizes="(min-width: 900px) 44vw, 90vw" width="900" height="600" alt="An empty room with warm wooden floors and tall windows letting in afternoon light" loading="lazy"></figure>
+            <p class="svc__desc">Prepare a new home before moving in, so the first box you unpack goes into a space that already feels like yours.</p>
+            <p class="svc__meta">Good for · empty homes before furniture arrives</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="move-in">Book This Service <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="svc" data-svc="move-out">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="false" aria-controls="svc-moveout" id="svc-moveout-btn">
+              <span class="svc__num">04</span><span class="svc__name">Move-Out Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-moveout" role="region" aria-labelledby="svc-moveout-btn">
+            <figure class="svc__img"><img src="assets/img/svc-moveout-900.webp" srcset="assets/img/svc-moveout-900.webp 900w, assets/img/svc-moveout-1800.webp 1800w" sizes="(min-width: 900px) 44vw, 90vw" width="900" height="506" alt="A woman lifting a cardboard moving box in a bright living room" loading="lazy"></figure>
+            <p class="svc__desc">Help leave a property fresh and presentable when moving out, so you can hand over the keys with one less thing on your mind.</p>
+            <p class="svc__meta">Good for · end of a tenancy or a sale handover</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="move-out">Book This Service <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="svc" data-svc="kitchen-bath">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="false" aria-controls="svc-kb" id="svc-kb-btn">
+              <span class="svc__num">05</span><span class="svc__name">Kitchen &amp; Bathroom Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-kb" role="region" aria-labelledby="svc-kb-btn">
+            <figure class="svc__img"><img src="assets/img/svc-kitchenbath-900.webp" srcset="assets/img/svc-kitchenbath-900.webp 900w, assets/img/svc-kitchenbath-1800.webp 1800w" sizes="(min-width: 900px) 44vw, 90vw" width="900" height="600" alt="Hands spraying and wiping a kitchen sink beneath a black arched tap" loading="lazy"></figure>
+            <p class="svc__desc">Focused attention on the areas that need regular care: sinks, fixtures, counters, mirrors and floors.</p>
+            <p class="svc__meta">Good for · busy weeks when the essentials matter most</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="kitchen-bath">Book This Service <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+        <article class="svc" data-svc="custom">
+          <h3 class="svc__head">
+            <button type="button" class="svc__btn" aria-expanded="false" aria-controls="svc-custom" id="svc-custom-btn">
+              <span class="svc__num">06</span><span class="svc__name">Custom Cleaning</span><span class="svc__plus" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="svc__body" id="svc-custom" role="region" aria-labelledby="svc-custom-btn">
+            <figure class="svc__img"><img src="assets/img/diff-bottles-640.webp" srcset="assets/img/diff-bottles-640.webp 640w, assets/img/diff-bottles-1200.webp 1200w" sizes="(min-width: 900px) 44vw, 90vw" width="640" height="960" alt="Two amber glass spray bottles and a wooden scrubbing brush on a kitchen counter" loading="lazy"></figure>
+            <p class="svc__desc">Cleaning tailored to your specific needs. Tell us what matters in your home and we’ll come back to you with what’s possible.</p>
+            <p class="svc__meta">Good for · particular rooms, tasks or routines</p>
+            <button type="button" class="btn btn--forest btn--sm" data-book-service="custom">Request a Quote <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- D · THE DIFFERENCE -->
+    <section class="diff" id="difference" aria-labelledby="diff-title">
+      <div class="diff__media">
+        <figure class="diff__main" data-reveal-img>
+          <img src="assets/img/diff-care-1200.webp" srcset="assets/img/diff-care-640.webp 640w, assets/img/diff-care-1200.webp 1200w" sizes="(min-width: 900px) 46vw, 100vw" width="1200" height="1807" alt="A woman in a green t-shirt carefully wiping a bathroom sink and its tap" loading="lazy" data-parallax>
+        </figure>
+        <p class="diff__stamp" aria-hidden="true"><span>Clean</span><em>with care</em></p>
+      </div>
+      <div class="diff__copy">
+        <p class="label label--light" data-reveal>03 · The cleaning difference</p>
+        <h2 class="display display--light" id="diff-title" data-reveal>Quiet, careful work <em>you can feel.</em></h2>
+        <ol class="diff__list">
+          <li data-reveal><span class="diff__n">i.</span><div><h3>Attention to detail</h3><p>Handles, switches, the edge of the tap. The small places that make a room feel finished.</p></div></li>
+          <li data-reveal><span class="diff__n">ii.</span><div><h3>A thoughtful order of work</h3><p>Top to bottom, dry to wet, room by room, so dust settles before floors are done and nothing is cleaned twice.</p></div></li>
+          <li data-reveal><span class="diff__n">iii.</span><div><h3>Respect for personal spaces</h3><p>Your belongings stay where you keep them. Anything you’d rather we leave alone, we leave alone.</p></div></li>
+          <li data-reveal><span class="diff__n">iv.</span><div><h3>Flexible service options</h3><p>One-off resets or a regular rhythm. Weekly, fortnightly or monthly, shaped around your home.</p></div></li>
+          <li data-reveal><span class="diff__n">v.</span><div><h3>Clear communication</h3><p>We confirm the details, timing and price with you before anything is booked. No surprises on the day.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- E · WHAT'S INCLUDED -->
+    <section class="included" id="included" aria-labelledby="included-title">
+      <header class="section-head section-head--center">
+        <p class="label" data-reveal>04 · What’s included</p>
+        <h2 class="display" id="included-title" data-reveal>Room by room, <em>carefully.</em></h2>
+        <p class="section-head__aside" data-reveal>A standard clean covers the visible, everyday areas below. Deep-clean extras are discussed and confirmed with you when we review your request.</p>
+      </header>
+
+      <div class="rooms" data-rooms>
+        <div class="rooms__tabs" role="tablist" aria-label="Rooms">
+          <button role="tab" id="tab-living" aria-controls="panel-living" aria-selected="true" tabindex="0"><span>01</span>Living Areas</button>
+          <button role="tab" id="tab-kitchen" aria-controls="panel-kitchen" aria-selected="false" tabindex="-1"><span>02</span>Kitchen</button>
+          <button role="tab" id="tab-bath" aria-controls="panel-bath" aria-selected="false" tabindex="-1"><span>03</span>Bathrooms</button>
+          <button role="tab" id="tab-bed" aria-controls="panel-bed" aria-selected="false" tabindex="-1"><span>04</span>Bedrooms</button>
+        </div>
+
+        <div class="rooms__panel" role="tabpanel" id="panel-living" aria-labelledby="tab-living" tabindex="0">
+          <figure class="rooms__img arch"><img src="assets/img/room-living-900.webp" srcset="assets/img/room-living-900.webp 900w, assets/img/room-living-1800.webp 1800w" sizes="(min-width: 900px) 40vw, 90vw" width="900" height="600" alt="An open-plan living room with soft armchairs and teal cushions beside wide windows" loading="lazy"></figure>
+          <div class="rooms__lists">
+            <h3 class="rooms__h">Standard clean</h3>
+            <ul class="check">
+              <li>Dust accessible surfaces</li>
+              <li>Clean visible furniture surfaces</li>
+              <li>Vacuum or clean floors</li>
+              <li>Tidy the visible space</li>
+            </ul>
+            <h3 class="rooms__h rooms__h--extra">Deep-clean extras <span>to discuss with your quote</span></h3>
+            <ul class="check check--extra">
+              <li>Skirting boards and door frames</li>
+              <li>Light switches and door handles in detail</li>
+              <li>Under movable furniture, where safe to reach</li>
+            </ul>
+          </div>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-kitchen" aria-labelledby="tab-kitchen" tabindex="0" hidden>
+          <figure class="rooms__img arch"><img src="assets/img/room-kitchen-640.webp" srcset="assets/img/room-kitchen-640.webp 640w, assets/img/room-kitchen-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" width="640" height="960" alt="A white kitchen island with a brass tap, fresh greens and wooden stools" loading="lazy"></figure>
+          <div class="rooms__lists">
+            <h3 class="rooms__h">Standard clean</h3>
+            <ul class="check">
+              <li>Clean countertops</li>
+              <li>Wipe exterior appliance surfaces</li>
+              <li>Clean sink and fixtures</li>
+              <li>Clean visible surfaces and floors</li>
+            </ul>
+            <h3 class="rooms__h rooms__h--extra">Deep-clean extras <span>to discuss with your quote</span></h3>
+            <ul class="check check--extra">
+              <li>Inside the oven or fridge</li>
+              <li>Cabinet fronts and handles in detail</li>
+              <li>Splashback and extractor hood exterior</li>
+            </ul>
+          </div>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-bath" aria-labelledby="tab-bath" tabindex="0" hidden>
+          <figure class="rooms__img arch"><img src="assets/img/room-bath-640.webp" srcset="assets/img/room-bath-640.webp 640w, assets/img/room-bath-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" width="640" height="960" alt="A freestanding white bathtub on a terrazzo floor beside a tall dark window" loading="lazy"></figure>
+          <div class="rooms__lists">
+            <h3 class="rooms__h">Standard clean</h3>
+            <ul class="check">
+              <li>Clean sinks and fixtures</li>
+              <li>Clean toilets</li>
+              <li>Clean shower and bath surfaces</li>
+              <li>Clean mirrors</li>
+              <li>Clean floors</li>
+            </ul>
+            <h3 class="rooms__h rooms__h--extra">Deep-clean extras <span>to discuss with your quote</span></h3>
+            <ul class="check check--extra">
+              <li>Detailed attention to limescale on fixtures</li>
+              <li>Tile grout detailing</li>
+              <li>Extractor fan covers and radiators</li>
+            </ul>
+          </div>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-bed" aria-labelledby="tab-bed" tabindex="0" hidden>
+          <figure class="rooms__img arch"><img src="assets/img/room-bed-640.webp" srcset="assets/img/room-bed-640.webp 640w, assets/img/room-bed-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" width="640" height="960" alt="A calm bedroom with white linen and a bedside lamp, warm sunlight falling across the wall" loading="lazy"></figure>
+          <div class="rooms__lists">
+            <h3 class="rooms__h">Standard clean</h3>
+            <ul class="check">
+              <li>Dust accessible surfaces</li>
+              <li>Make beds when requested</li>
+              <li>Clean visible furniture surfaces</li>
+              <li>Vacuum or clean floors</li>
+            </ul>
+            <h3 class="rooms__h rooms__h--extra">Deep-clean extras <span>to discuss with your quote</span></h3>
+            <ul class="check check--extra">
+              <li>Under the bed, where accessible</li>
+              <li>Wardrobe and drawer exteriors in detail</li>
+              <li>Skirting boards and window sills</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="fineprint" data-reveal>Lists are a guide, not a fixed contract. What’s included in your visit is confirmed with you before booking.</p>
+    </section>
+
+    <!-- F · BEFORE & AFTER -->
+    <section class="ba" id="results" aria-labelledby="ba-title">
+      <div class="ba__head">
+        <p class="label" data-reveal>05 · Before &amp; after</p>
+        <h2 class="display" id="ba-title" data-reveal>The feeling of <em>a reset.</em></h2>
+        <p class="ba__note" data-reveal><strong>Concept imagery.</strong> Each pairing shows two different rooms by different photographers, chosen to illustrate the difference a clean can make. These are not Wrenfold jobs or customer results.</p>
+      </div>
+      <div class="ba__tabs" role="tablist" aria-label="Choose a room to compare" data-ba-tabs>
+        <button role="tab" aria-selected="true" data-ba="kitchen">Kitchen</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-ba="bath">Bathroom</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-ba="living">Living room</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-ba="bed">Bedroom</button>
+      </div>
+      <div class="compare" data-compare style="--pos:50%">
+        <img class="compare__after" data-after src="assets/img/ba-kitchen-after-1800.webp" srcset="assets/img/ba-kitchen-after-900.webp 900w, assets/img/ba-kitchen-after-1800.webp 1800w" sizes="(min-width: 1400px) 1320px, 94vw" width="1800" height="1186" alt="After (concept): a bright, tidy kitchen with clear white counters and wooden stools" loading="lazy">
+        <div class="compare__before-wrap" aria-hidden="false">
+          <img class="compare__before" data-before src="assets/img/ba-kitchen-before-1200.webp" srcset="assets/img/ba-kitchen-before-640.webp 640w, assets/img/ba-kitchen-before-1200.webp 1200w" sizes="(min-width: 1400px) 1320px, 94vw" width="1200" height="1800" alt="Before (concept): a cluttered kitchen counter with dishes stacked by the sink" loading="lazy">
+        </div>
+        <span class="compare__tag compare__tag--before">Before · concept</span>
+        <span class="compare__tag compare__tag--after">After · concept</span>
+        <span class="compare__handle" aria-hidden="true"><span></span></span>
+        <label class="sr-only" for="compare-range">Drag to compare before and after</label>
+        <input class="compare__range" id="compare-range" type="range" min="0" max="100" value="50" data-compare-range>
+      </div>
+    </section>
+
+    <!-- G · HOW BOOKING WORKS -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <header class="section-head">
+        <p class="label" data-reveal>06 · How booking works</p>
+        <h2 class="display" id="how-title" data-reveal>Three calm steps <em>to a fresh home.</em></h2>
+      </header>
+      <ol class="how__steps">
+        <li class="how__step" data-reveal>
+          <span class="how__num">01</span>
+          <h3>Choose Your Clean</h3>
+          <p>Select the service that suits your home: regular upkeep, a deep clean, a move, or something custom.</p>
+        </li>
+        <li class="how__step" data-reveal>
+          <span class="how__num">02</span>
+          <h3>Tell Us About Your Home</h3>
+          <p>Share the property size and your preferred cleaning date and time of day.</p>
+        </li>
+        <li class="how__step" data-reveal>
+          <span class="how__num">03</span>
+          <h3>Confirm Your Booking</h3>
+          <p>We review your request and contact you to confirm availability and pricing. Nothing is booked until you agree.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- H · BOOKING -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="book__intro">
+        <p class="label label--light">07 · Booking request</p>
+        <h2 class="display display--light" id="book-title">Request your <em>cleaning.</em></h2>
+        <p class="book__lede">Five short steps. We’ll review your request and contact you to confirm availability and the final price. Nothing is booked or charged automatically.</p>
+        <ul class="book__assure">
+          <li>No online payment</li>
+          <li>No obligation until you confirm</li>
+          <li>Takes about two minutes</li>
+        </ul>
+        <figure class="book__img arch arch--soft"><img src="assets/img/trust-bedroom-640.webp" srcset="assets/img/trust-bedroom-640.webp 640w, assets/img/trust-bedroom-1200.webp 1200w" sizes="320px" width="640" height="853" alt="Morning sun across a bed with soft grey linen and a plant by the window" loading="lazy"></figure>
+      </div>
+
+      <div class="book__card">
+        <ol class="progress" aria-label="Booking progress" data-progress>
+          <li class="is-current" aria-current="step"><span class="progress__n">1</span><span class="progress__t">Service</span></li>
+          <li><span class="progress__n">2</span><span class="progress__t">Home</span></li>
+          <li><span class="progress__n">3</span><span class="progress__t">Date</span></li>
+          <li><span class="progress__n">4</span><span class="progress__t">Contact</span></li>
+          <li><span class="progress__n">5</span><span class="progress__t">Review</span></li>
+        </ol>
+        <p class="progress__status" aria-live="polite" data-step-status>Step 1 of 5 · Choose your service</p>
+
+        <form class="bform" novalidate data-booking-form>
+          <!-- Step 1 -->
+          <fieldset class="bstep is-active" data-step="1">
+            <legend class="bstep__title">Which clean would you like?</legend>
+            <div class="tiles" role="radiogroup" aria-describedby="err-service">
+              <label class="tile"><input type="radio" name="service" value="regular" required><span class="tile__n">01</span><span class="tile__name">Regular Cleaning</span><span class="tile__hint">Ongoing upkeep</span></label>
+              <label class="tile"><input type="radio" name="service" value="deep"><span class="tile__n">02</span><span class="tile__name">Deep Cleaning</span><span class="tile__hint">A thorough refresh</span></label>
+              <label class="tile"><input type="radio" name="service" value="move-in"><span class="tile__n">03</span><span class="tile__name">Move-In Cleaning</span><span class="tile__hint">Before you unpack</span></label>
+              <label class="tile"><input type="radio" name="service" value="move-out"><span class="tile__n">04</span><span class="tile__name">Move-Out Cleaning</span><span class="tile__hint">Before you hand over</span></label>
+              <label class="tile"><input type="radio" name="service" value="kitchen-bath"><span class="tile__n">05</span><span class="tile__name">Kitchen &amp; Bathroom</span><span class="tile__hint">The essentials</span></label>
+              <label class="tile"><input type="radio" name="service" value="custom"><span class="tile__n">06</span><span class="tile__name">Custom Cleaning</span><span class="tile__hint">Tailored to you</span></label>
+            </div>
+            <p class="err" id="err-service" data-err="service"></p>
+          </fieldset>
+
+          <!-- Step 2 -->
+          <fieldset class="bstep" data-step="2" hidden>
+            <legend class="bstep__title">Tell us about your home</legend>
+            <div class="field">
+              <span class="field__label" id="lbl-ptype">Property type</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lbl-ptype" aria-describedby="err-propertyType">
+                <label><input type="radio" name="propertyType" value="House" required><span>House</span></label>
+                <label><input type="radio" name="propertyType" value="Apartment"><span>Apartment</span></label>
+                <label><input type="radio" name="propertyType" value="Other"><span>Other</span></label>
+              </div>
+              <p class="err" id="err-propertyType" data-err="propertyType"></p>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label class="field__label" for="f-bedrooms">Bedrooms</label>
+                <select id="f-bedrooms" name="bedrooms" required aria-describedby="err-bedrooms">
+                  <option value="">Select</option><option>Studio</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+                </select>
+                <p class="err" id="err-bedrooms" data-err="bedrooms"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-bathrooms">Bathrooms</label>
+                <select id="f-bathrooms" name="bathrooms" required aria-describedby="err-bathrooms">
+                  <option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+                </select>
+                <p class="err" id="err-bathrooms" data-err="bathrooms"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-size">Approximate property size <span class="opt">optional</span></label>
+              <input id="f-size" name="size" type="text" inputmode="text" autocomplete="off" placeholder="e.g. 85 m² or 900 sq ft" maxlength="40">
+            </div>
+            <div class="field">
+              <span class="field__label" id="lbl-freq">How often?</span>
+              <div class="seg seg--4" role="radiogroup" aria-labelledby="lbl-freq" aria-describedby="err-frequency">
+                <label><input type="radio" name="frequency" value="One-time" required><span>One-time</span></label>
+                <label><input type="radio" name="frequency" value="Weekly"><span>Weekly</span></label>
+                <label><input type="radio" name="frequency" value="Fortnightly"><span>Fortnightly</span></label>
+                <label><input type="radio" name="frequency" value="Monthly"><span>Monthly</span></label>
+              </div>
+              <p class="err" id="err-frequency" data-err="frequency"></p>
+            </div>
+          </fieldset>
+
+          <!-- Step 3 -->
+          <fieldset class="bstep" data-step="3" hidden>
+            <legend class="bstep__title">When would suit you?</legend>
+            <p class="bstep__note">These are preferences, not reserved slots. We’ll confirm availability with you directly.</p>
+            <div class="row2">
+              <div class="field">
+                <label class="field__label" for="f-date">Preferred date</label>
+                <input id="f-date" name="date" type="date" required aria-describedby="err-date">
+                <p class="err" id="err-date" data-err="date"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-altdate">Alternative date <span class="opt">optional</span></label>
+                <input id="f-altdate" name="altDate" type="date" aria-describedby="err-altDate">
+                <p class="err" id="err-altDate" data-err="altDate"></p>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field__label" id="lbl-time">Preferred time of day</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lbl-time" aria-describedby="err-time">
+                <label><input type="radio" name="time" value="Morning" required><span>Morning</span></label>
+                <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+                <label><input type="radio" name="time" value="Flexible"><span>Flexible</span></label>
+              </div>
+              <p class="err" id="err-time" data-err="time"></p>
+            </div>
+          </fieldset>
+
+          <!-- Step 4 -->
+          <fieldset class="bstep" data-step="4" hidden>
+            <legend class="bstep__title">How can we reach you?</legend>
+            <div class="field">
+              <label class="field__label" for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="err-name">
+              <p class="err" id="err-name" data-err="name"></p>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label class="field__label" for="f-phone">Phone number</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="24" aria-describedby="err-phone">
+                <p class="err" id="err-phone" data-err="phone"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-email">Email address</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="err-email">
+                <p class="err" id="err-email" data-err="email"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-address">Property address</label>
+              <input id="f-address" name="address" type="text" autocomplete="street-address" required maxlength="160" aria-describedby="err-address">
+              <p class="err" id="err-address" data-err="address"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-city">City / Area</label>
+              <input id="f-city" name="city" type="text" autocomplete="address-level2" required maxlength="80" aria-describedby="err-city">
+              <p class="err" id="err-city" data-err="city"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-access">Pets or access information <span class="opt">optional</span></label>
+              <textarea id="f-access" name="access" rows="2" maxlength="400" placeholder="e.g. a friendly dog, a gate code, parking notes"></textarea>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-notes">Notes or special instructions <span class="opt">optional</span></label>
+              <textarea id="f-notes" name="notes" rows="3" maxlength="800" placeholder="Rooms to focus on, products you prefer, anything we should know"></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Step 5 -->
+          <fieldset class="bstep" data-step="5" hidden>
+            <legend class="bstep__title">Review your request</legend>
+            <dl class="summary" data-summary></dl>
+            <div class="field">
+              <span class="field__label" id="lbl-channel">Send my request by</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lbl-channel">
+                <label><input type="radio" name="channel" value="whatsapp" checked><span>WhatsApp</span></label>
+                <label><input type="radio" name="channel" value="email"><span>Email</span></label>
+              </div>
+              <p class="bstep__note" data-channel-note></p>
+            </div>
+            <p class="demo-note" data-demo-note hidden></p>
+          </fieldset>
+
+          <div class="bform__nav">
+            <button type="button" class="btn btn--ghost" data-prev hidden>← Back</button>
+            <button type="button" class="btn btn--forest" data-next>Continue <span class="btn__arrow" aria-hidden="true">→</span></button>
+            <button type="submit" class="btn btn--clay" data-submit hidden>Request My Booking</button>
+          </div>
+          <p class="err err--form" role="alert" data-form-error></p>
+        </form>
+
+        <div class="done" data-done hidden tabindex="-1">
+          <span class="done__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          <h3 class="done__title" data-done-title>Your request is ready to send.</h3>
+          <p data-done-text></p>
+          <p class="done__next">Once we receive it, we’ll contact you to confirm availability and final pricing. Your cleaning is not booked until we’ve both confirmed.</p>
+          <div class="done__actions">
+            <a class="btn btn--forest btn--sm" href="#" target="_blank" rel="noopener" data-done-reopen>Open again</a>
+            <button type="button" class="btn btn--ghost btn--sm" data-copy-summary>Copy request summary</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-restart>Start a new request</button>
+          </div>
+          <p class="done__copied" aria-live="polite" data-copied></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- I · TRUST -->
+    <section class="trust" id="care" aria-labelledby="trust-title">
+      <div class="trust__media">
+        <figure class="trust__img" data-reveal-img><img src="assets/img/trust-1800.webp" srcset="assets/img/trust-900.webp 900w, assets/img/trust-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 100vw" width="1800" height="1200" alt="A woman carrying a cleaning caddy and broom up a bright, white staircase" loading="lazy" data-parallax></figure>
+      </div>
+      <div class="trust__copy">
+        <p class="label" data-reveal>08 · Trust &amp; reassurance</p>
+        <h2 class="display" id="trust-title" data-reveal>Your home, <em>treated as a home.</em></h2>
+        <p class="trust__lede" data-reveal>Letting someone into your home is personal. We take that seriously, and we’d rather earn your trust through how we work than ask for it.</p>
+        <dl class="trust__list">
+          <div data-reveal><dt>Your belongings, respected</dt><dd>Things are cleaned around and returned to where they live. Private spaces and items you’d like left alone stay untouched.</dd></div>
+          <div data-reveal><dt>Clear communication</dt><dd>You’ll know what’s planned, when we’re arriving and what it will cost before anything is confirmed.</dd></div>
+          <div data-reveal><dt>Careful attention to detail</dt><dd>We work methodically and take the time to do the visible things well, rather than rushing to cover everything.</dd></div>
+          <div data-reveal><dt>Your preferences, remembered</dt><dd>Products you prefer, rooms to prioritise, how you like the bed made. Tell us once, in your notes.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- J · FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <header class="faq__head">
+        <p class="label" data-reveal>09 · Questions</p>
+        <h2 class="display" id="faq-title" data-reveal>Good things <em>to know.</em></h2>
+        <p data-reveal>Can’t find your answer? Add your question to the notes in your booking request and we’ll come back to you.</p>
+      </header>
+      <div class="faq__list" data-faq>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa1" id="qa1-b">What is included in a regular home cleaning?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa1" role="region" aria-labelledby="qa1-b" hidden><p>A regular clean focuses on the visible, everyday areas: dusting accessible surfaces, cleaning kitchen counters and exterior appliance surfaces, sinks, toilets, showers, mirrors and floors. The room-by-room list above is a guide, and we confirm exactly what’s included before your first visit.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa2" id="qa2-b">What is the difference between regular and deep cleaning?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa2" role="region" aria-labelledby="qa2-b" hidden><p>Regular cleaning keeps a home consistently fresh. A deep clean takes more time and goes into more detail, often covering areas a regular visit doesn’t, such as skirting boards or the inside of appliances. Which extras are possible for your home is agreed when we review your request.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa3" id="qa3-b">Do I need to provide cleaning supplies?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa3" role="region" aria-labelledby="qa3-b" hidden><p>This is confirmed with you when we discuss your booking. If you’d like particular products used in your home, or have any sensitivities, mention it in your notes and we’ll talk it through.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa4" id="qa4-b">Can I request a specific cleaning date?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa4" role="region" aria-labelledby="qa4-b" hidden><p>Yes. Choose a preferred date and time of day in the booking form, plus an alternative if you can. These are requests rather than reserved slots; we’ll contact you to confirm what’s available.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa5" id="qa5-b">Can I book recurring cleaning?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa5" role="region" aria-labelledby="qa5-b" hidden><p>Yes. Choose weekly, fortnightly or monthly in the form. We’ll agree a regular day and time with you when we confirm your first visit.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa6" id="qa6-b">How is the cleaning price determined?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa6" role="region" aria-labelledby="qa6-b" hidden><p>Pricing depends on things like the service, the size and condition of your home, how often you’d like a clean, and any extras. The form doesn’t calculate a price; we confirm one with you before anything is booked.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa7" id="qa7-b">Can I request additional cleaning tasks?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa7" role="region" aria-labelledby="qa7-b" hidden><p>Yes. Add them to the notes in your request, or choose Custom Cleaning. We’ll let you know what we can include and whether it affects the time or price.</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false" aria-controls="qa8" id="qa8-b">How do I change or cancel a booking?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+          <div class="qa__a" id="qa8" role="region" aria-labelledby="qa8-b" hidden><p>Get in touch as early as you can using the contact details in your confirmation. Any notice period or cancellation terms are explained to you before your booking is confirmed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- K · FINAL CTA -->
+    <section class="final" aria-labelledby="final-title">
+      <figure class="final__bg"><img src="assets/img/final-1800.webp" srcset="assets/img/final-900.webp 900w, assets/img/final-1800.webp 1800w" sizes="100vw" width="1800" height="1200" alt="A sunlit living room with a grey sofa, wooden coffee table and light falling across the floor" loading="lazy" data-parallax></figure>
+      <div class="final__panel" data-reveal>
+        <svg class="final__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 36V18a12 12 0 0 1 24 0v18" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 36h24" stroke="currentColor" stroke-width="1.4"/><path d="M14 36V22.5c3.6 0 6 1.4 6 4.6 0-3.2 2.4-4.6 6-4.6V36" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="12.5" r="1.5" fill="currentColor"/></svg>
+        <h2 class="display" id="final-title">Your home deserves <em>a little extra care.</em></h2>
+        <p>Make room for the things you love. Let us take care of the cleaning.</p>
+        <div class="final__actions">
+          <a class="btn btn--forest" href="#book" data-book-link>Book Your Cleaning <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--line" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- L · FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#top" aria-label="Wrenfold Home Care, back to top">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 36V18a12 12 0 0 1 24 0v18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 36h24" stroke="currentColor" stroke-width="1.6"/><path d="M14 36V22.5c3.6 0 6 1.4 6 4.6 0-3.2 2.4-4.6 6-4.6V36" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="20" cy="12.5" r="1.6" fill="currentColor"/></svg>
+          <span class="brand__word">Wrenfold<span class="brand__sub">Home Care</span></span>
+        </a>
+        <p class="footer__tag"><em>The art of a fresh home.</em></p>
+        <p>Thoughtful residential cleaning for people who’d rather spend their time on the things they love.</p>
+      </div>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
+        <a href="#services" data-book-service-link="regular">Regular Home Cleaning</a>
+        <a href="#services" data-book-service-link="deep">Deep Cleaning</a>
+        <a href="#services" data-book-service-link="move-in">Move-In Cleaning</a>
+        <a href="#services" data-book-service-link="move-out">Move-Out Cleaning</a>
+        <a href="#services" data-book-service-link="kitchen-bath">Kitchen &amp; Bathroom</a>
+        <a href="#services" data-book-service-link="custom">Custom Cleaning</a>
+      </nav>
+      <div class="footer__col">
+        <h2>Contact</h2>
+        <p class="ph" data-contact="phone"></p>
+        <p class="ph" data-contact="email"></p>
+        <p class="ph" data-contact="area"></p>
+        <a class="btn btn--porcelain btn--sm" href="#book" data-book-link>Book Your Cleaning</a>
+      </div>
+      <div class="footer__col">
+        <h2>Follow</h2>
+        <a href="#" class="ph-link" data-social="instagram" aria-label="Instagram (placeholder link)">Instagram</a>
+        <a href="#" class="ph-link" data-social="facebook" aria-label="Facebook (placeholder link)">Facebook</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p>© <span data-year>2026</span> Wrenfold Home Care. All rights reserved.</p>
+      <p class="footer__concept">Wrenfold Home Care is an illustrative <a href="https://github.com/Compass-Digital-SL/compass-housecleaning" rel="noopener">Compass Digital</a> concept, not a real operating cleaning business. Photography via <a href="https://github.com/Compass-Digital-SL/compass-housecleaning/blob/main/CREDITS.md" rel="noopener">Unsplash (credits)</a>.</p>
+    </div>
+  </footer>
+
+  <a class="mbar" href="#book" data-book-link data-mbar>Book Your Cleaning <span aria-hidden="true">→</span></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="script.js?v=1" defer></script>
+</body>
+</html>
